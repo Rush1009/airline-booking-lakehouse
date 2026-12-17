@@ -1,0 +1,32 @@
+name: Airline Lakehouse CI
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  python-syntax:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Check out repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+
+      - name: Check notebook script syntax
+        run: |
+          python -m py_compile \
+            01_airline_bronze_bookings.py \
+            02_airline_silver_bookings.py \
+            03_airline_dimensions.py \
+            04_airline_gold_bookings.py
