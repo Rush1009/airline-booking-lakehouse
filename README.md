@@ -1,3 +1,11 @@
+[![Airline Lakehouse CI](https://github.com/Rush1009/airline-booking-lakehouse/actions/workflows/ci.yml/badge.svg)](https://github.com/Rush1009/airline-booking-lakehouse/actions/workflows/ci.yml)
+
+![Azure](https://img.shields.io/badge/Azure-0078D4?logo=microsoftazure&logoColor=white)
+![Data Factory](https://img.shields.io/badge/Azure-Data%20Factory-0078D4)
+![Databricks](https://img.shields.io/badge/Azure-Databricks-FF3621)
+![PySpark](https://img.shields.io/badge/PySpark-Spark-E25A1C?logo=apachespark&logoColor=white)
+![Delta Lake](https://img.shields.io/badge/Delta%20Lake-00ADD8)
+
 # Airline Booking Lakehouse on Azure
 
 A portfolio data engineering project that processes synthetic airline bookings from ADLS Gen2 into Delta Lake. Azure Data Factory reads the source batch and triggers a four-task Azure Databricks job.
